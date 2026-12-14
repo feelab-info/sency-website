@@ -16,3 +16,9 @@ Supported by Fundação para a Ciência e a Tecnologia (FCT), these initiatives 
 
 Read <a href="https://cmuportugal.org/media/cmu-portugal-will-host-19-visiting-research-scholars-at-carnegie-mellon-in-2026/" target="_blank">the full announcement on the CMU Portugal website.</a>
 </div>
+
+
+<br/>
+<div style="width:100%; text-align:center">
+<a href="#" onclick="window.history.back()">Back</a>
+</div>
