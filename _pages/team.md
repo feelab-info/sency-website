@@ -9,6 +9,8 @@ nav: true
 
 <!--- #### Current Members --->
 
+### Current Members
+
 {% for person in site.data.members %}
 
 <!-- The paddingtop and margin-top edits allow anchors to link properly. -->
@@ -52,6 +54,9 @@ nav: true
 <!-- #### Former Members -->
 
 
+
+### Former Members
+
 {% for person in site.data.former_members %}
 
 <!-- The paddingtop and margin-top edits allow anchors to link properly. -->
@@ -60,9 +65,16 @@ nav: true
     <div>
         <h4>{{person.name}}{% if person.degrees %}, {{person.degrees}} {% endif %}</h4> 
         {{person.position}} <br>
-        <i class="fa fa-envelope"></i> <em>{{person.email}}</em> <br>
+         <i class="fa fa-flag"></i> <em>{{person.country}}</em> <br>
+        <!--<i class="fa fa-envelope"></i> <em>{{person.partner}}</em> <br>-->
+        {% if person.email %}
+          <i class="fa fa-envelope"></i> <em>{{person.email}}</em> <br>
+        {% endif %}
         {% if person.twitter %}
           <i class="fab fa-twitter"></i> <a href= "http://twitter.com/{{person.twitter}}" target="_blank"> @{{person.twitter}} </a> <br>
+        {% endif %}
+         {% if person.linkedin %}
+          <i class="fab fa-linkedin"></i> <a href= "https://www.linkedin.com/in/{{person.linkedin | uri_escape}}" target="_blank"> @{{person.linkedin}} </a> <br>
         {% endif %}
         {% if person.website %}
           <i class="fa fa-globe"></i> <a href= "{{person.website}}" target="_blank">{{person.website}}</a> <br>
@@ -76,11 +88,10 @@ nav: true
         {% if person.orcid %}
           <i class="ai ai-orcid"></i> <a href="http://{{person.orcid}}" target="_blank"> {{person.orcid}}</a> <br>
         {% endif %}
-
     </div>
-    <div class="col-sm-12" style="padding:0">
+    <!--<div class="col-sm-12" style="padding:0">
         <p class="text-justify">{{person.description | markdownify}}</p>
-    </div>
+    </div>-->
 </div>
 <hr>
 {% endfor %}

@@ -63,14 +63,6 @@
   linkedin: "nicollas-nogueira-591232283"
   description: "Nicollas Nogueira is a student of Electrical Engineering and Computer Science at the Instituto Superior Técnico, University of Lisbon. Previously, he worked on a project applying large language models (LLMs) in the context of energy communities for ITI/LARSyS. At SENCY, his work focuses on updating and integrating the sensor infrastructure for energy and water monitoring, including communication and data storage, as well as supporting the assessment of the viability of industrial kitchens within energy communities."
 
-- name: Liliana Sun
-  degrees: BSc
-  image: team_Liliana_Sun.jpg
-  country: Portugal
-  linkedin: "liliana-sun-668b42280"
-  orcid: "orcid.org/0009-0000-1327-2767"
-  description: "Liliana Sun received her B.Sc. in Computer and Informatics Engineering from Instituto Superior Técnico and is currently pursuing a Master’s degree in the same field. She specializes in Visualization & Interaction and Artificial Intelligence. She is currently participating in the SENCY project, where she develops interfaces that integrate large language models to create more intelligent and interactive AI systems."
-
 - name: Luís Martins
   degrees: BSc
   image: team_Luis_Martins.jpeg
@@ -80,16 +72,31 @@
   orcid: "orcid.org/0009-0001-0993-9837"
   description: "Luís received his B.Sc degree in Eletrical and Computer Engineering at Nova FCT and is taking his master’s at Instituto Superior Técnico (IST) with major in Control, Robotics and AI. He is a Research Fellow at INESC-ID working at the ATE project. Some of his interests lie on the fields of machine learning and data science, embedded systems and also smart grid operations. He has worked in research previoulsy at Nova SBE and also at FCT."
   
-- name: Mariana Brites
-  image: team_Mariana_Lameiro.jpg
-  country: Portugal
-  linkedin: "mariana-lameiro"
-  website: https://marianalameiro.netlify.app
-  orcid: "orcid.org/0009-0001-1071-7481"
-  description: "Mariana Lameiro is currently pursuing a B.Sc. degree in General Studies at the University of Lisbon, with minors in Biology, Mathematics, and Psychology, and complementary coursework in Programming. She has been a Research Intern at LASIGE – Large-Scale Informatics Systems Laboratory, University of Lisbon, where she applied computational methodologies and Large Language Models to accelerometry data for predictive modelling of Parkinson's disease progression. In parallel, she has been a Research Trainee at IBEB – Institute of Biophysics and Biomedical Engineering, conducting literature reviews on evoked potentials and developing technical proficiency in EEG data processing and neural signal analysis"
+- name: Bruno Henrique Dias
+  degrees: PhD
+  country: Brazil
+  image: team_Bruno-Dias.jpg
+  #altimage: 
+  #position: Postdoc
+  email: bruno.dias (at) ufjf.br
+  scholar: _vzwdEUAAAAJ
+  #website: https://cse.mit.edu/people/vineet-jagadeesan-nair/
+  orcid: 0000-0002-7663-235X
+  description: Bruno Dias received BSc. from Federal University of Juiz de Fora - UFJF in 2005, MSc. and PhD. degrees from PUC-Rio in 2006 and 2010, respectively, all in the field of the electric power system. 
+                He is an Associate Professor at UFJF, Brazil, and IEEE Senior Member since 2017. His research interests include power systems operation and planning, applied optimization and artificial intelligence, electricity markets and power system economics.
 
-- name: André Bento
-  image: team_Andre-Bento.jpeg
-  country: Portugal
-  linkedin: "andré-bento-a32b18205"
-  description: "André Bento received his B.Sc. in Computer Science and Engineering from Instituto Superior Técnico, University of Lisbon, and is currently pursuing a Master's degree in the same field, specializing in Artificial Intelligence and Cybersecurity. As part of the SENCY project, his research focuses on Non-Intrusive Load Monitoring applied to industrial kitchen environments, using deep learning and tabular modelling to estimate individual appliance consumption from aggregate power measurements. Alongside his studies, he works as a Data Scientist at Cloudflare, where he develops machine learning systems for forecasting and churn prediction."
+- name: Paulo Barbosa
+  degrees: MSc
+  country: Brazil
+  image: team_Paulo-Ramos.jpeg
+  #altimage: 
+  #position: Postdoc
+  email: paulo.barbosa (at) ice.ufjf.br
+  scholar: sVM6uysAAAAJ
+  #website: https://cse.mit.edu/people/vineet-jagadeesan-nair/
+  orcid: 0000-0002-2514-6714
+  description: Paulo Barbosa holds a Bachelor of Science degree in Electrical Engineering from the University of Vassouras, which he earned in 2020. 
+                With a commitment to addressing energy challenges through a computer science lens, he embarked on a Master's program in Computer Science at the Federal University of Juiz de Fora in the same year. 
+                His research attempts primarily to understand the enhancement of various deep learning models tailored for electrical demand forecasting tasks. 
+                This pursuit has led him to examine the efficacy of deep learning models grounded in recurrent and Transformer architectures, delving into the pre-processing techniques and interpretability of predictions through SHAP Values. 
+                Presently, as he advances into the Electrical Engineering PhD program, Paulo aims to leverage his accumulated expertise to find novel methodologies for addressing electrical demand forecasting problems. His goal is to develop and implement innovative techniques that can furnish robust and optimized solutions, ensuring the satisfaction of the stakeholders within the electrical sector.
