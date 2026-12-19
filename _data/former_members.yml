@@ -13,7 +13,6 @@
   description: "André Bento received his B.Sc. in Computer Science and Engineering from Instituto Superior Técnico, University of Lisbon, and is currently pursuing a Master's degree in the same field, specializing in Artificial Intelligence and Cybersecurity. As part of the SENCY project, his research focuses on Non-Intrusive Load Monitoring applied to industrial kitchen environments, using deep learning and tabular modelling to estimate individual appliance consumption from aggregate power measurements. Alongside his studies, he works as a Data Scientist at Cloudflare, where he develops machine learning systems for forecasting and churn prediction."
 
 - name: Liliana Sun
-  degrees: BSc
   image: team_Liliana_Sun.jpg
   country: Portugal
   linkedin: "liliana-sun-668b42280"
